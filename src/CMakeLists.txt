@@ -1,9 +1,7 @@
 # Set the source files
 add_library(bluecurve-style-qt${QT_MAJOR_VERSION} MODULE
   bluecurvestyle.cpp
-  bluecurvestyle.h
   bluecurvestyleplugin.cpp
-  bluecurvestyleplugin.h
 )
 
 set_target_properties(bluecurve-style-qt${QT_MAJOR_VERSION} PROPERTIES
