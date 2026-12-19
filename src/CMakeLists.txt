@@ -11,6 +11,7 @@ set_target_properties(bluecurve-style-qt${QT_MAJOR_VERSION} PROPERTIES
 
 target_link_libraries(bluecurve-style-qt${QT_MAJOR_VERSION} PRIVATE
   Qt${QT_MAJOR_VERSION}::Widgets
+  Qt${QT_MAJOR_VERSION}::WidgetsPrivate
 )
 
 install(TARGETS bluecurve-style-qt${QT_MAJOR_VERSION} DESTINATION ${KDE_INSTALL_QTPLUGINDIR}/styles/)

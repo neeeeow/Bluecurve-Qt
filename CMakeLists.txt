@@ -41,7 +41,7 @@ function(build_Qt6)
   include(KDEInstallDirs6)
   include(KDECMakeSettings)
   
-  find_package(Qt6 REQUIRED COMPONENTS Core Widgets)
+  find_package(Qt6 REQUIRED COMPONENTS Core Widgets WidgetsPrivate)
   
   # Different binary folder name
   add_subdirectory(src build-qt6)
